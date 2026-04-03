@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-agri-green: #76B82A;
+  --color-agri-brown: #6B3E26;
+  --color-agri-dark: #1a1a1a;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-agri-dark font-sans antialiased;
+  }
+}
+
+.glass {
+  @apply bg-white/90 backdrop-blur-md border border-black/5;
+}
+
+.text-gradient {
+  @apply text-agri-green;
+}
+
+.btn-primary {
+  @apply bg-agri-brown hover:bg-agri-brown/90 text-white px-8 py-4 rounded-full font-bold transition-all flex items-center justify-center gap-2 shadow-lg;
+}
